@@ -1,3 +1,5 @@
+Nama: (nama Anda), NIM: (NIM Anda)
+
 # PawMart — Perlengkapan Hewan Kesayangan
 Tugas Pemrograman Web I (INF2511) Pertemuan 13 · ES6, Modular JavaScript & Fetch API (Sub-CPMK06.1.2)
 
@@ -5,7 +7,6 @@ Tema: katalog toko perlengkapan hewan. Struktur folder mengikuti demo/praktikum;
 
 ## Cara menjalankan
 ```
-cd pawmart-minggu13
 python3 -m http.server 8013
 # buka http://localhost:8013
 ```
@@ -48,4 +49,19 @@ fetch hanya reject saat jaringan gagal. Status 404/500 tetap resolve, sehingga d
 role="status" dan aria-live="polite" pada status; role berubah menjadi "alert" saat error; aria-busy diatur di blok finally; fokus tombol terlihat (focus-visible); semua gambar punya alt.
 
 ## Bukti
-Folder bukti/ berisi screenshot 4 state dan cuplikan Console.
+![success](bukti/1-success.png)
+*success*
+
+![empty](bukti/2-empty.png)
+*empty*
+
+![error](bukti/3-error.png)
+*error*
+
+![loading](bukti/4-loading.png)
+*loading*
+
+![console](bukti/5-console.png)
+*console*
+
+[Lembar observasi](bukti/lembar-observasi.md)
