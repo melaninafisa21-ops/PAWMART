@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nama": "Makanan Kucing Salmon 1 kg", "kategori": "makanan", "harga": 65000, "gambar": "img/makanan-kucing.svg" },
+  { "id": 2, "nama": "Makanan Anjing Dewasa 1 kg", "kategori": "makanan", "harga": 58000, "gambar": "img/makanan-anjing.svg" },
+  { "id": 3, "nama": "Pasir Kucing Wangi Lemon 5 L", "kategori": "perawatan", "harga": 45000, "gambar": "img/pasir.svg" },
+  { "id": 4, "nama": "Mainan Bola Berlonceng", "kategori": "mainan", "harga": 15000, "gambar": "img/bola.svg" },
+  { "id": 5, "nama": "Kandang Lipat Kecil", "kategori": "kandang", "harga": 185000, "gambar": "img/kandang.svg" },
+  { "id": 6, "nama": "Kalung Nama Hewan", "kategori": "aksesoris", "harga": 25000, "gambar": "img/kalung.svg" }
+]
